@@ -1,0 +1,16 @@
+*.o
+*.dSYM/
+build/
+
+parent
+child
+sum_arrays
+
+.idea/
+.vscode/
+.DS_Store
+cmake-build-debug/
+CMakeLists.txt
+main.cpp
+
+**/testdata/shared.map
