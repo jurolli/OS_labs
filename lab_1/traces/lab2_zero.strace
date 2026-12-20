@@ -1,0 +1,93 @@
+23    execve("./lab_2/build/parent", ["./lab_2/build/parent"], 0xffffd245ded0 /* 4 vars */) = 0
+23    brk(NULL)                         = 0xaaaafdf4d000
+23    mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff903ad000
+23    faccessat(AT_FDCWD</work>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+23    openat(AT_FDCWD</work>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+23    fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=6936, ...}) = 0
+23    mmap(NULL, 6936, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffff903ab000
+23    close(3</etc/ld.so.cache>)        = 0
+23    openat(AT_FDCWD</work>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+23    read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+23    fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+23    mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff901a7000
+23    mmap(0xffff901b0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffff901b0000
+23    munmap(0xffff901a7000, 36864)     = 0
+23    munmap(0xffff9036e000, 28560)     = 0
+23    mprotect(0xffff9034a000, 77824, PROT_NONE) = 0
+23    mmap(0xffff9035d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xffff9035d000
+23    mmap(0xffff90362000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff90362000
+23    close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+23    set_tid_address(0xffff903adfb0)   = 23
+23    set_robust_list(0xffff903adfc0, 24) = 0
+23    rseq(0xffff903ae600, 0x20, 0, 0xd428bc00) = 0
+23    mprotect(0xffff9035d000, 12288, PROT_READ) = 0
+23    mprotect(0xaaaabe07f000, 4096, PROT_READ) = 0
+23    mprotect(0xffff903b3000, 8192, PROT_READ) = 0
+23    prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+23    munmap(0xffff903ab000, 6936)      = 0
+23    getpid()                          = 23
+23    write(2</tmp/messages.txt>, "[parent] PID=23\n\320\222\320\262\320\265\320\264\320\270\321\202\320\265 \320\270\320\274\321\217 \321\204\320\260\320\271\320\273\320\260:\n", 50) = 50
+23    getrandom("\xb8\x7d\x92\xc1\xfe\xdf\x83\xe2", 8, GRND_NONBLOCK) = 8
+23    brk(NULL)                         = 0xaaaafdf4d000
+23    brk(0xaaaafdf6e000)               = 0xaaaafdf6e000
+23    fstat(0<pipe:[10901]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+23    read(0<pipe:[10901]>, "lab_2/testdata/zero.txt\n", 4096) = 24
+23    openat(AT_FDCWD</work>, "lab_2/testdata/zero.txt", O_RDONLY) = 3</work/lab_2/testdata/zero.txt>
+23    pipe2([4<pipe:[10905]>, 5<pipe:[10905]>], 0) = 0
+23    clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffff903adfb0) = 24
+23    close(5<pipe:[10905]> <unfinished ...>
+24    set_robust_list(0xffff903adfc0, 24 <unfinished ...>
+23    <... close resumed>)              = 0
+24    <... set_robust_list resumed>)    = 0
+23    close(3</work/lab_2/testdata/zero.txt> <unfinished ...>
+24    close(4<pipe:[10905]> <unfinished ...>
+23    <... close resumed>)              = 0
+24    <... close resumed>)              = 0
+23    read(4<pipe:[10905]>,  <unfinished ...>
+24    dup3(3</work/lab_2/testdata/zero.txt>, 0<pipe:[10901]>, 0) = 0</work/lab_2/testdata/zero.txt>
+24    dup3(5<pipe:[10905]>, 1</tmp/result.txt>, 0) = 1<pipe:[10905]>
+24    close(3</work/lab_2/testdata/zero.txt>) = 0
+24    close(5<pipe:[10905]>)            = 0
+24    execve("./lab_2/build/child", ["child"], 0xffffe41d7158 /* 4 vars */) = 0
+24    brk(NULL)                         = 0xaaaae1975000
+24    mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffb6639000
+24    faccessat(AT_FDCWD</work>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+24    openat(AT_FDCWD</work>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+24    fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=6936, ...}) = 0
+24    mmap(NULL, 6936, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffffb6637000
+24    close(3</etc/ld.so.cache>)        = 0
+24    openat(AT_FDCWD</work>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+24    read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+24    fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+24    mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffb6433000
+24    mmap(0xffffb6440000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffffb6440000
+24    munmap(0xffffb6433000, 53248)     = 0
+24    munmap(0xffffb65fe000, 12176)     = 0
+24    mprotect(0xffffb65da000, 77824, PROT_NONE) = 0
+24    mmap(0xffffb65ed000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xffffb65ed000
+24    mmap(0xffffb65f2000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffffb65f2000
+24    close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+24    set_tid_address(0xffffb6639fb0)   = 24
+24    set_robust_list(0xffffb6639fc0, 24) = 0
+24    rseq(0xffffb663a600, 0x20, 0, 0xd428bc00) = 0
+24    mprotect(0xffffb65ed000, 12288, PROT_READ) = 0
+24    mprotect(0xaaaacec1f000, 4096, PROT_READ) = 0
+24    mprotect(0xffffb663f000, 8192, PROT_READ) = 0
+24    prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+24    munmap(0xffffb6637000, 6936)      = 0
+24    getpid()                          = 24
+24    write(2</tmp/messages.txt>, "[child] PID=24\n", 15) = 15
+24    getrandom("\x6d\xfc\xe7\x48\xb8\x14\xdc\xc0", 8, GRND_NONBLOCK) = 8
+24    brk(NULL)                         = 0xaaaae1975000
+24    brk(0xaaaae1996000)               = 0xaaaae1996000
+24    fstat(0</work/lab_2/testdata/zero.txt>, {st_mode=S_IFREG|0644, st_size=5, ...}) = 0
+24    read(0</work/lab_2/testdata/zero.txt>, "10 0\n", 4096) = 5
+24    write(2</tmp/messages.txt>, "\320\224\320\265\320\273\320\265\320\275\320\270\320\265 \320\275\320\260 0\n", 22) = 22
+24    exit_group(3)                     = ?
+24    +++ exited with 3 +++
+23    <... read resumed>"", 4096)       = 0
+23    --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=24, si_uid=0, si_status=3, si_utime=0, si_stime=0} ---
+23    close(4<pipe:[10905]>)            = 0
+23    wait4(24, [{WIFEXITED(s) && WEXITSTATUS(s) == 3}], 0, NULL) = 24
+23    exit_group(1)                     = ?
+23    +++ exited with 1 +++
