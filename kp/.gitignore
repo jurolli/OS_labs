@@ -1,0 +1,7 @@
+/client
+/server
+/build/
+/trace.log
+.idea
+
+!/CMakeLists.txt
